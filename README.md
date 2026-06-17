@@ -1,0 +1,3 @@
+# cronlint
+
+Crontab linter scaffold.

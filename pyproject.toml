@@ -1,0 +1,9 @@
+[project]
+name = 'cronlint'
+version = '0.1.0'
+description = 'Crontab linter for invalid fields and overlapping schedules'
+requires-python = '>=3.10'
+authors = [{ name = 'Nathan Lefebvre' }]
+
+[project.scripts]
+cronlint = 'cronlint:main'
