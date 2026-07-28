@@ -1,0 +1,4 @@
+# sample crontab for cronlint
+* * * * * /usr/local/bin/healthcheck
+*/2 * * * * /usr/local/bin/cache-warm
+0 3 * * * /usr/local/bin/backup
